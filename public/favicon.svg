@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Shield background -->
+  <path d="M16 2L4 7v8c0 7.4 5.1 14.3 12 16 6.9-1.7 12-8.6 12-16V7L16 2z" fill="#1e3a8a"/>
+  <!-- Inner shield highlight -->
+  <path d="M16 4.5L6 8.8V15c0 6.2 4.2 11.9 10 13.7 5.8-1.8 10-7.5 10-13.7V8.8L16 4.5z" fill="#2563eb"/>
+  <!-- Lock body -->
+  <rect x="11" y="17" width="10" height="8" rx="1.5" fill="white"/>
+  <!-- Lock shackle -->
+  <path d="M13 17v-2.5a3 3 0 016 0V17" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <!-- Keyhole -->
+  <circle cx="16" cy="21" r="1.5" fill="#1e3a8a"/>
+  <rect x="15.25" y="21" width="1.5" height="2.5" rx=".5" fill="#1e3a8a"/>
+</svg>
